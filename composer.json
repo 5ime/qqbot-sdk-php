@@ -1,0 +1,30 @@
+{
+    "name": "5ime/qqbot-sdk-php",
+    "description": "QQ 机器人开放平台 API v2 的 PHP SDK（HTTP OpenAPI + Webhook + WebSocket），零第三方依赖",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["qq", "qqbot", "sdk", "bot", "api-v2"],
+    "authors": [
+        {
+            "name": "iami233",
+            "homepage": "https://5ime.cn"
+        }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "ext-curl": "*",
+        "ext-json": "*",
+        "ext-hash": "*",
+        "ext-sodium": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "QQBot\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "QQBot\\Tests\\": "tests/"
+        }
+    }
+}
