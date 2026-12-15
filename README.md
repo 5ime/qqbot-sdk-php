@@ -1,6 +1,6 @@
 # QQ 机器人 PHP SDK
 
-QQ 机器人开放平台 [API v2](https://bot.q.qq.com/wiki/develop/api-v2/) 的 PHP SDK：HTTP OpenAPI、Webhook、WebSocket。零第三方依赖（Ed25519 走 ext-sodium），全项目 `declare(strict_types=1)`。
+QQ 机器人 [API v2](https://bot.q.qq.com/wiki/develop/api-v2/) 的 PHP SDK：HTTP OpenAPI / Webhook / WebSocket，零第三方依赖，全项目严格类型。
 
 ## 环境要求
 
@@ -8,16 +8,16 @@ PHP >= 8.1（64 位），需启用 curl / json / hash / sodium 四个扩展。
 
 ## 安装
 
-直接引源码：
-
-```php
-require __DIR__ . '/qqbot-sdk-php/autoload.php';
-```
-
-或 Composer（只声明扩展依赖，不装第三方包）：
+Composer 安装：
 
 ```bash
 composer require 5ime/qqbot-sdk-php
+```
+
+或手动引源码：
+
+```php
+require __DIR__ . '/path/to/qqbot-sdk-php/autoload.php';
 ```
 
 ## 初始化
